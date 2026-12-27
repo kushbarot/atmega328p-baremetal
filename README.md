@@ -13,7 +13,8 @@ My journey learning bare-metal programming on the ATmega328P, working directly w
 
 - **Microcontroller:** ATmega328P
 - **Language:** C
-- **Editor:** VS Code
+- **IDE:** VS Code with PlatformIO
+- **Toolchain:** avr-gcc and avr-libc (no Arduino framework)
 - **Version control:** Git and GitHub
 
 ## Repository Structure
@@ -25,6 +26,11 @@ My journey learning bare-metal programming on the ATmega328P, working directly w
 | `common/` | Reusable drivers (`include/` and `src/`) |
 | `docs/` | Setup notes, fuse notes and references |
 
+## How to Build
+
+1. Open a topic folder (for example `learning/led_blink`) in VS Code.
+2. Click **Build** in the PlatformIO toolbar.
+3. Connect the programmer or board and click **Upload**.
 
 ## Reference
 
